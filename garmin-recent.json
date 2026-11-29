@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-28T23:41:30Z",
-  "today": "2026-11-28",
+  "fetched_at": "2026-11-29T07:29:03Z",
+  "today": "2026-11-29",
   "recent_activities": [
     {
       "activity_id": "25218742263",
@@ -267,49 +267,21 @@
       "active_kcal": 369.0,
       "elevation_gain_ft": 13,
       "speed_avg_mph": 4.2
-    },
-    {
-      "activity_id": "25081393631",
-      "date": "2026-11-14",
-      "start_time": "18:18:46",
-      "type": "walking",
-      "name": "Jupiter Walking",
-      "duration_sec": 2223,
-      "distance_mi": 1.81,
-      "hr_avg_bpm": 68.0,
-      "hr_max_bpm": 80.0,
-      "active_kcal": 176.0,
-      "elevation_gain_ft": 3,
-      "speed_avg_mph": 2.93
-    },
-    {
-      "activity_id": "25080878376",
-      "date": "2026-11-14",
-      "start_time": "17:01:15",
-      "type": "treadmill_running",
-      "name": "Treadmill Running",
-      "duration_sec": 909,
-      "distance_mi": 0.28,
-      "hr_avg_bpm": 89.0,
-      "hr_max_bpm": 97.0,
-      "active_kcal": 74.0,
-      "elevation_gain_ft": null,
-      "speed_avg_mph": 1.12
     }
   ],
   "today_stats": {
-    "steps": 3838,
-    "floors": 2.2792,
+    "steps": 14427,
+    "floors": 4.54199,
     "resting_hr_bpm": 45,
-    "active_kcal": 83.0,
-    "body_battery": 70,
+    "active_kcal": 303.0,
+    "body_battery": null,
     "stress_avg": 20,
-    "week_steps": 95322
+    "week_steps": 96858
   },
   "training_readiness": {
-    "score": 91,
-    "level": "HIGH",
-    "feedback": "WELL_RECOVERED"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": 42.0,
   "intensity": {
@@ -333,9 +305,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 94.0
   },
-  "spo2_avg_pct": 93.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 14.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": null,
+    "sleep_brpm": null
   }
 }
