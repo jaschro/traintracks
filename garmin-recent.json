@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T07:29:03Z",
+  "fetched_at": "2026-11-29T17:53:03Z",
   "today": "2026-11-29",
   "recent_activities": [
     {
@@ -270,18 +270,18 @@
     }
   ],
   "today_stats": {
-    "steps": 14427,
-    "floors": 4.54199,
+    "steps": 580,
+    "floors": 0.0,
     "resting_hr_bpm": 45,
-    "active_kcal": 303.0,
-    "body_battery": null,
-    "stress_avg": 20,
-    "week_steps": 96858
+    "active_kcal": 6.0,
+    "body_battery": 100,
+    "stress_avg": 15,
+    "week_steps": 97438
   },
   "training_readiness": {
-    "score": null,
-    "level": null,
-    "feedback": null
+    "score": 95,
+    "level": "PRIME",
+    "feedback": "WELL_RESTED"
   },
   "vo2max": 42.0,
   "intensity": {
@@ -289,25 +289,25 @@
     "week_vigorous_sec": 6720
   },
   "hrv": {
-    "date": "2026-11-28",
-    "weekly_avg_ms": 44,
-    "last_night_ms": 50,
+    "date": "2026-11-29",
+    "weekly_avg_ms": 46,
+    "last_night_ms": 48,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-11-28",
-    "sleep_sec": 34320,
-    "score": 91,
-    "deep_sec": 5760,
-    "light_sec": 17580,
-    "rem_sec": 10980,
-    "awake_sec": 780,
-    "respiration_brpm": 14.0,
-    "spo2_pct": 94.0
+    "date": "2026-11-29",
+    "sleep_sec": 25980,
+    "score": 96,
+    "deep_sec": 6060,
+    "light_sec": 14340,
+    "rem_sec": 5580,
+    "awake_sec": 0,
+    "respiration_brpm": 13.0,
+    "spo2_pct": 95.0
   },
-  "spo2_avg_pct": null,
+  "spo2_avg_pct": 94.0,
   "respiration": {
-    "waking_brpm": null,
-    "sleep_brpm": null
+    "waking_brpm": 14.0,
+    "sleep_brpm": 13.0
   }
 }
