@@ -1,4 +1,6 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emx1e49qi9k906,2026-11-29,00:20:07,generic,Common Machines,bodyweight-light-equipment,Bodyweight — Light Equipment,decline-sit-ups,Decline Sit Ups,,1,,20,,,,,,,,,,,,,,
+emx1e49qi5d907,2026-11-29,00:20:07,generic,Common Machines,bodyweight-light-equipment,Bodyweight — Light Equipment,decline-sit-ups,Decline Sit Ups,,2,,20,,,,,,,,,,,,,,
 emx17m6a4gkh01,2026-11-28,21:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,1,,30,,,,,,,,,,,,,,
 emx17m6a4und02,2026-11-28,21:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,2,,20,,,,,,,,,,,,,,
 emx17mqcrf7i04,2026-11-28,21:18:31,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,split,1,,30,,,,,,,,,,,,,,
