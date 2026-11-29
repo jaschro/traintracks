@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-27T17:15:00Z",
-  "coach_note": "Fri Nov 27 - Admirals Cove, legs and hips plus a steady Zone 2 walk. Recovery is only middling after Thanksgiving: HRV 40, resting HR 51 (up from 46-47), body battery 33 this morning. Sleep was fine at 7.6 h. So this is a solid-but-not-heroic day: top sets taken past the number on the machines that are safe to push, hamstrings kept light, and the cardio at a steady Zone 2 rather than anything hard. Legs were last loaded Monday at Portofino (leg press 115 x20, extension 90 x18); the Admirals machines read heavier - 160 x20 on this leg press on Nov 14 - so the numbers below are this gym's, not Portofino's. Note the Pec Fly / Reverse Fly machine here is in kg; nothing else is. This is the last day of the training week and every goal is already met, so nothing here is chasing a count.",
+  "generated_at": "2026-11-29T19:45:00Z",
+  "coach_note": "Sun Nov 29 - Portofino, day 2 of the week and the best recovery numbers in the file: readiness 95 (Prime), body battery 100, HRV 48 against a 46 average, resting HR 45, 7.2 h sleep. Yesterday was light. This is the day to spend it: a Peloton ride that gets the week's Zone 2 started and includes one short hard block (3 x 3 min - that's the 10 minutes above 132 you wanted to stay mindful of, done on the one day a week your body says yes), then upper body with the top sets moved up after Wednesday's numbers (row 100 x28, pec fly 85 x20, rear delt 80 x20), and the pulling progression - today the negatives are the real thing, not assisted reps. Legs were Friday, so one leg press top set and nothing else for legs. No hamstring work.",
   "exercises": [
     {
-      "machine_id": "m1785619713315",
-      "gym_id": "gym_1785005216520",
-      "machine": "Slat Belt Treadmill (electric)",
-      "gym": "Admirals Cove",
-      "room": "Aerobic Area",
-      "note": "Main cardio, done first. 5 min flat easy, then 30 min at 3.6-3.8 mph on a 5-7% grade - that's the incline-walk recipe from the lactate test that puts you at 121-131 without running. 5 min flat to finish. Keep it under 132; today is not the day for Zone 3.",
+      "machine_id": "pa04",
+      "gym_id": "portofino",
+      "machine": "Peloton",
+      "gym": "Portofino Gym",
+      "room": "Aerobic Room",
+      "note": "40 min: 5 easy, 15 min at 120-129, then 3 x (3 min hard at 135-145 / 3 min easy), then 2 min easy. The hard blocks are the week's only above-132 work; everything else this week stays in Zone 2 or below.",
       "sets": [
         {
           "set": 1,
@@ -17,99 +17,67 @@
       ]
     },
     {
-      "machine_id": "m1785005256712",
-      "gym_id": "gym_1785005216520",
-      "machine": "Leg Press",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Nov 14 was 80/120/160 x30/30/20. Two warm-ups, then 180 AMRAP - stop when the knees drift in or the lower back lifts off the pad. 15 clean reps is the target; 20 means 200 next time.",
+      "machine_id": "push-ups",
+      "gym_id": "generic",
+      "machine": "Push Ups",
+      "gym": "Common Machines",
+      "room": "Bodyweight — No Equipment",
+      "note": "Set 1 decline AMRAP, feet on the bench (40 Wednesday). Rest 2 min. Set 2 flat AMRAP (45). Set 3 incline close-grip slow, ~20, stop when the elbows flare.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 100,
-          "reps": 15
+          "reps": 40,
+          "variant": [
+            "decline"
+          ]
         },
         {
           "set": 2,
-          "weight_lb": 140,
-          "reps": 12
+          "reps": 45,
+          "variant": [
+            "regular"
+          ]
         },
         {
           "set": 3,
-          "weight_lb": 180,
-          "reps": 15
+          "reps": 20,
+          "variant": [
+            "incline"
+          ]
         }
       ]
     },
     {
-      "machine_id": "m1785005305369",
-      "gym_id": "gym_1785005216520",
-      "machine": "Leg Extension",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Nov 16 was 45/55 x15 with room. Warm-up, then 70 AMRAP with a 1-second hold at the top.",
+      "machine_id": "pm02",
+      "gym_id": "portofino",
+      "machine": "Seated Row Machine",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "100 x28 Wednesday. Warm-up, then 115 AMRAP - this one should finally end before 20.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 45,
-          "reps": 12
-        },
-        {
-          "set": 2,
           "weight_lb": 70,
+          "reps": 12
+        },
+        {
+          "set": 2,
+          "weight_lb": 115,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1785701695686",
-      "gym_id": "gym_1785005216520",
-      "machine": "Leg Curl",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Hamstrings stay easy: 2 x 12 at 35, slow on the way back, stop with 4-5 reps in hand. Not an AMRAP.",
+      "machine_id": "pw02",
+      "gym_id": "portofino",
+      "machine": "Lat Pulldown Machine",
+      "gym": "Portofino Gym",
+      "room": "Weight Room",
+      "note": "95 x15 Wednesday - stay at 95 and take it past 15 if it's there. Bar to the collarbone.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 35,
-          "reps": 12
-        },
-        {
-          "set": 2,
-          "weight_lb": 35,
-          "reps": 12
-        }
-      ]
-    },
-    {
-      "machine_id": "m1785618137870",
-      "gym_id": "gym_1785005216520",
-      "machine": "Hip Thrust",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "New machine for the log. Start light to learn it: 2 sets of 12, a 2-second squeeze at the top, ribs down. Note the weight you land on.",
-      "sets": [
-        {
-          "set": 1,
-          "reps": 12
-        },
-        {
-          "set": 2,
-          "reps": 12
-        }
-      ]
-    },
-    {
-      "machine_id": "m1785006086200",
-      "gym_id": "gym_1785005216520",
-      "machine": "Abductor",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Nov 16 was 65/75/85 x10. Warm-up at 65, then 95 AMRAP.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": 65,
+          "weight_lb": 60,
           "reps": 12
         },
         {
@@ -120,36 +88,138 @@
       ]
     },
     {
-      "machine_id": "m1785006115413",
-      "gym_id": "gym_1785005216520",
-      "machine": "Adductor",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Nov 16 was 45/55/65 x15. Warm-up at 50, then 80 AMRAP.",
+      "machine_id": "m1795462545620",
+      "gym_id": "generic",
+      "machine": "Dead Hang",
+      "gym": "Common Machines",
+      "room": "Bodyweight — Light Equipment",
+      "note": "Two hangs, shoulders packed. 35 and 30 Wednesday; aim 40 on the first.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 50,
+          "duration_sec": 40
+        },
+        {
+          "set": 2,
+          "duration_sec": 30
+        }
+      ]
+    },
+    {
+      "machine_id": "pw01",
+      "gym_id": "portofino",
+      "machine": "Assisted Pullup & Dip Machine",
+      "gym": "Portofino Gym",
+      "room": "Weight Room",
+      "note": "NEGATIVES this time (Wednesday was 10 assisted reps - fine, but not the drill). Assist at -100, get to the top, lower over 5 full seconds. One set of 4. Stop at 3 if the 4th drops fast.",
+      "sets": [
+        {
+          "set": 1,
+          "weight_lb": -100,
+          "reps": 4,
+          "variant": [
+            "vertical"
+          ]
+        }
+      ]
+    },
+    {
+      "machine_id": "pm04",
+      "gym_id": "portofino",
+      "machine": "Pec Fly",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "85 x20 Wednesday. Warm-up at 55, then 95 AMRAP with a 1 s squeeze.",
+      "sets": [
+        {
+          "set": 1,
+          "weight_lb": 55,
           "reps": 12
         },
         {
           "set": 2,
-          "weight_lb": 80,
+          "weight_lb": 95,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1785007780604",
-      "gym_id": "gym_1785005216520",
-      "machine": "Decline Ab Bench Situps",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "One AMRAP set, hands across the chest, then one set of 15.",
+      "machine_id": "m1782480059048",
+      "gym_id": "portofino",
+      "machine": "Rear Deltoid",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "80 x20 Wednesday (with two stops). Warm-up at 55, then 90 AMRAP, no swinging.",
       "sets": [
         {
           "set": 1,
-          "reps": 20
+          "weight_lb": 55,
+          "reps": 12
+        },
+        {
+          "set": 2,
+          "weight_lb": 90,
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "machine_id": "pm08",
+      "gym_id": "portofino",
+      "machine": "Seated Shoulder Press",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "65 x7 twice now. Stay at 65 - if you get 9 or 10 today, that's the progress.",
+      "sets": [
+        {
+          "set": 1,
+          "weight_lb": 45,
+          "reps": 12
+        },
+        {
+          "set": 2,
+          "weight_lb": 65,
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "machine_id": "pw06",
+      "gym_id": "portofino",
+      "machine": "Seated Leg Press Machine",
+      "gym": "Portofino Gym",
+      "room": "Weight Room",
+      "note": "Legs were Friday, so one top set only: warm-up at 85, then 125 AMRAP (115 x20 last Monday with 'maybe 25' in you).",
+      "sets": [
+        {
+          "set": 1,
+          "weight_lb": 85,
+          "reps": 12,
+          "variant": [
+            "lo-hi-wide"
+          ]
+        },
+        {
+          "set": 2,
+          "weight_lb": 125,
+          "reps": 15,
+          "variant": [
+            "lo-hi-wide"
+          ]
+        }
+      ]
+    },
+    {
+      "machine_id": "pm01",
+      "gym_id": "portofino",
+      "machine": "Adjustable Decline Abdominal Bench",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "One AMRAP, hands across the chest, then 15.",
+      "sets": [
+        {
+          "set": 1,
+          "reps": 25
         },
         {
           "set": 2,
@@ -158,34 +228,20 @@
       ]
     },
     {
-      "machine_id": "m1785177917318",
-      "gym_id": "gym_1785005216520",
-      "machine": "Reverse Sit Ups",
-      "gym": "Admirals Cove",
-      "room": "Machines",
-      "note": "Fixed 2 x 20 - lower back, not an AMRAP.",
+      "machine_id": "elbow-planks",
+      "gym_id": "generic",
+      "machine": "Elbow Planks",
+      "gym": "Common Machines",
+      "room": "Bodyweight — No Equipment",
+      "note": "Week's planks start here: one AMRAP hold (100 s last Monday), then 45 s.",
       "sets": [
         {
           "set": 1,
-          "reps": 20
+          "duration_sec": 100
         },
         {
           "set": 2,
-          "reps": 20
-        }
-      ]
-    },
-    {
-      "machine_id": "m1785619284163",
-      "gym_id": "gym_1785005216520",
-      "machine": "Ski Ergometer",
-      "gym": "Admirals Cove",
-      "room": "Aerobic Area",
-      "note": "Optional finisher, 8 minutes easy - lats and shoulders from a different angle than the hangs, and nothing in it to hurt a hamstring. Skip if the body battery says so.",
-      "sets": [
-        {
-          "set": 1,
-          "duration_sec": 480
+          "duration_sec": 45
         }
       ]
     }
