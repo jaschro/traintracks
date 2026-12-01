@@ -1,0 +1,4 @@
+[
+{"weight_lb":85,"reps":12,"variant":["lo-hi-wide"],"gym":"Portofino Gym","room_id":"weights","room":"Weight Room","machine":"Seated Leg Press Machine","time":"13:21:08","notes":"Please understand that the tag 'lo-high-wide' is three different positions. So 20 with that tag is really 60 reps","id":"emx50wdirni501","set":1,"date":"2026-12-01","machine_id":"pw06","gym_id":"portofino"},
+{"weight_lb":115,"reps":20,"variant":["lo-hi-wide"],"gym":"Portofino Gym","room_id":"weights","room":"Weight Room","machine":"Seated Leg Press Machine","time":"13:21:08","notes":"","id":"emx50wdiraod02","set":2,"date":"2026-12-01","machine_id":"pw06","gym_id":"portofino"}
+]
