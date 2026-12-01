@@ -1,4 +1,6 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emx50wdirni501,2026-12-01,13:21:08,portofino,Portofino Gym,weights,Weight Room,pw06,Seated Leg Press Machine,lo-hi-wide,1,85,12,,,,,,,,,,,,,,Please understand that the tag 'lo-high-wide' is three different positions. So 20 with that tag is really 60 reps
+emx50wdiraod02,2026-12-01,13:21:08,portofino,Portofino Gym,weights,Weight Room,pw06,Seated Leg Press Machine,lo-hi-wide,2,115,20,,,,,,,,,,,,,,
 emx468vwu78801,2026-11-30,21:08:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,4582,76.37,3.73,,,,84,25252094315,76.37,,,,,Miami Beach walk (Garmin 25252094315; 3.73 mi; +13 ft). All Zone 1 - max minute HR ~90 (Karvonen RHR 46 / max 168).
 emx468vwuytc02,2026-11-30,22:26:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,1462,24.37,1.11,,,,88,25252094540,24.35,,,,,Miami Beach walk (Garmin 25252094540; 1.11 mi; +23 ft). All Zone 1 - max minute HR ~109 (Karvonen RHR 46 / max 168).
 emx45b7e60t701,2026-11-30,22:36:52,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,1,,20,,,,,,,,,,,,,,
