@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T17:15:00Z",
-  "coach_note": "Tue Dec 1 - Portofino, legs day. Recovery is strong: 9.1 h sleep, HRV 49 (avg 48), resting HR 46, readiness 94. Sunday was upper body plus the ride (which the watch logged as multisport - I've moved it onto the Peloton; it had 31 Zone 2 and 7 Zone 3 minutes, so the week's hard block is done). Yesterday was 5 miles of walking and push-ups. Legs were last loaded Friday at Admirals, so today: the Portofino leg press top set that's still open (125), extension, calves, hips, light hamstrings - then 20 Zone 2 minutes to close out the week's 45. Push-ups are already past their weekly goal (192 of 140), so none today; planks, squats and lunges still need reps. And a correction on the pull-up machine: you were right that negatives on an assisted machine make no sense. Negatives belong on a bar (5th Street). Here, the progression is assisted pull-ups with less assist each time.",
+  "generated_at": "2026-12-01T17:20:00Z",
+  "coach_note": "Tue Dec 1 - Portofino, legs day. Recovery is strong: 9.1 h sleep, HRV 49 (avg 48), resting HR 46, readiness 94. Sunday was upper body plus the ride (which the watch logged as multisport - I've moved it onto the Peloton; it had 31 Zone 2 and 7 Zone 3 minutes, so the week's hard block is done). Yesterday was 5 miles of walking and push-ups. Legs were last loaded Friday at Admirals, so today: the Portofino leg press top set that's still open (125), extension, calves, hips, light hamstrings - then a 20-minute Peloton class to close out the week's 45 Zone 2 minutes. Push-ups are already past their weekly goal (192 of 140), so none today; planks, squats and lunges still need reps. And a correction on the pull-up machine: you were right that negatives on an assisted machine make no sense. Negatives belong on a bar (5th Street). Here, the progression is assisted pull-ups with less assist each time.",
   "exercises": [
     {
-      "machine_id": "pa04",
+      "machine_id": "pa05",
       "gym_id": "portofino",
-      "machine": "Peloton",
+      "machine": "Treadmill",
       "gym": "Portofino Gym",
       "room": "Aerobic Room",
-      "note": "Warm-up: 8 min easy, under 120. Zone 2 is at the end.",
+      "note": "Warm-up: 8 min easy walk, 3.0-3.3 mph, flat. Just enough to be warm for the leg press.",
       "sets": [
         {
           "set": 1,
@@ -237,10 +237,10 @@
       "machine": "Peloton",
       "gym": "Portofino Gym",
       "room": "Aerobic Room",
-      "note": "Finisher: 20 min with 15 held at 120-129. Week needs 14 more Zone 2 minutes. Nothing above 132 today - Sunday covered it.",
+      "note": "Finisher: one 20-minute class, a low-impact or endurance ride rather than a HIIT one - the aim is to sit at 120-129 for most of it. Week needs 14 more Zone 2 minutes; nothing above 132 today, Sunday covered it.",
       "sets": [
         {
-          "set": 2,
+          "set": 1,
           "duration_sec": 1200
         }
       ]
