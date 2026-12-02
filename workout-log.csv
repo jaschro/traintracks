@@ -1,6 +1,8 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
 emx6bzi3tob901,2026-12-02,11:19:16,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,25,,,,,,,,,,,,,,
 emx6bzi3tyti02,2026-12-02,11:19:16,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,2,,25,,,,,,,,,,,,,,
+emx6bzs2ac3d04,2026-12-02,11:19:29,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,25,,,,,,,,,,,,,,
+emx6bzs2a2ft05,2026-12-02,11:19:29,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,right,2,,25,,,,,,,,,,,,,,
 emx50wdirni501,2026-12-01,13:21:08,portofino,Portofino Gym,weights,Weight Room,pw06,Seated Leg Press Machine,lo-hi-wide,1,85,12,,,,,,,,,,,,,,Please understand that the tag 'lo-high-wide' is three different positions. So 20 with that tag is really 60 reps
 emx50wdiraod02,2026-12-01,13:21:08,portofino,Portofino Gym,weights,Weight Room,pw06,Seated Leg Press Machine,lo-hi-wide,2,115,20,,,,,,,,,,,,,,
 emx50xo047vi04,2026-12-01,13:22:08,portofino,Portofino Gym,aerobic,Aerobic Room,pa05,Treadmill,,1,,,180,3,,3,,,,,,,,,,
