@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-02T04:14:28Z",
-  "today": "2026-12-01",
+  "fetched_at": "2026-12-03T02:19:51Z",
+  "today": "2026-12-02",
   "recent_activities": [
+    {
+      "activity_id": "25272571957",
+      "date": "2026-12-02",
+      "start_time": "15:03:12",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "duration_sec": 1186,
+      "distance_mi": 0.97,
+      "hr_avg_bpm": 83.0,
+      "hr_max_bpm": 98.0,
+      "active_kcal": 99.0,
+      "elevation_gain_ft": 7,
+      "speed_avg_mph": 2.95
+    },
     {
       "activity_id": "25263655649",
       "date": "2026-12-01",
@@ -312,40 +326,40 @@
     }
   ],
   "today_stats": {
-    "steps": 14177,
-    "floors": 5.05381,
-    "resting_hr_bpm": 44,
-    "active_kcal": 453.0,
-    "body_battery": 39,
-    "stress_avg": 23,
-    "week_steps": 95942
+    "steps": 9165,
+    "floors": 1.38255,
+    "resting_hr_bpm": 45,
+    "active_kcal": 188.0,
+    "body_battery": 48,
+    "stress_avg": 21,
+    "week_steps": 92651
   },
   "training_readiness": {
-    "score": 98,
-    "level": "PRIME",
-    "feedback": "READY_TO_GO"
+    "score": 94,
+    "level": "HIGH",
+    "feedback": "ENERGIZED_BY_GOOD_SLEEP"
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 8160,
+    "week_moderate_sec": 9180,
     "week_vigorous_sec": 180
   },
   "hrv": {
-    "date": "2026-12-01",
-    "weekly_avg_ms": 49,
-    "last_night_ms": 61,
+    "date": "2026-12-02",
+    "weekly_avg_ms": 51,
+    "last_night_ms": 66,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-01",
-    "sleep_sec": 26880,
-    "score": 92,
-    "deep_sec": 3180,
-    "light_sec": 15420,
-    "rem_sec": 8280,
-    "awake_sec": 0,
+    "date": "2026-12-02",
+    "sleep_sec": 26220,
+    "score": 94,
+    "deep_sec": 3660,
+    "light_sec": 15540,
+    "rem_sec": 7020,
+    "awake_sec": 180,
     "respiration_brpm": 13.0,
-    "spo2_pct": 95.0
+    "spo2_pct": 94.0
   },
   "spo2_avg_pct": 93.0,
   "respiration": {
