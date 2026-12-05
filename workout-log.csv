@@ -1,4 +1,5 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emx9unu5s03y01,2026-12-04,13:39:00,generic,Common Machines,outdoor-activities,Outdoor Activities,bike-ride,Bike Ride,,1,,,1914,31.9,4.7,,,,91,25292612519,31.78,,,,,Miami Beach ride (Garmin 25292612519; 4.7 mi; +52 ft). All Zone 1 - max minute HR ~98 (Karvonen RHR 46 / max 168).
 emx9sgivqir801,2026-12-04,21:23:42,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,20,,,,,,,,,,,,,,
 emx9sgivq5uv02,2026-12-04,21:23:42,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,2,,20,,,,,,,,,,,,,,
 emx9sgwlnks404,2026-12-04,21:24:00,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,20,,,,,,,,,,,,,,
