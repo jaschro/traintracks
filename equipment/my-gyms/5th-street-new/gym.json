@@ -1,8 +1,4 @@
 {
-  "id": "5th-street-new",
-  "name": "5th Street (New)",
-  "icon": "🏋️",
-  "is_generic": false,
   "rooms": [
     {
       "id": "main",
@@ -91,8 +87,19 @@
           "muscles_worked": "",
           "image": "m1791727070548.jpg",
           "log_type": "weight"
+        },
+        {
+          "id": "m1796584000031",
+          "name": "Combo Lift",
+          "muscles_worked": "",
+          "image": "m1796584000031.jpg",
+          "log_type": "weight"
         }
       ]
     }
-  ]
+  ],
+  "id": "5th-street-new",
+  "name": "5th Street (New)",
+  "icon": "🏋️",
+  "is_generic": false
 }
