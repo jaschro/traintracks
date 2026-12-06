@@ -2,6 +2,7 @@ id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,re
 emxc663u1kse04,2026-12-06,13:23:03,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,20,,,,,,,,,,,,,,
 emxc66b2dgfv06,2026-12-06,13:23:13,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxc66b2d06707,2026-12-06,13:23:13,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,1,,,,,,,,,,,,,,
+emxcbtqczzvv01,2026-12-06,13:52:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,2878,47.97,1.85,,,,92,25314171883,47.97,,,,,Miami Beach walk (Garmin 25314171883; 1.85 mi; +39 ft). All Zone 1 - max minute HR ~118 (Karvonen RHR 46 / max 168).
 emxc7qxf1u6v09,2026-12-06,14:07:14,5th-street-new,5th Street (New),main,5th Street (New),m1791726280605,Combo Lift,,1,5,5,,,,,,,,,,,,,,
 emxc7qxf14pu0a,2026-12-06,14:07:14,5th-street-new,5th Street (New),main,5th Street (New),m1791726280605,Combo Lift,,2,5,5,,,,,,,,,,,,,,
 emxc7w0nojdh0c,2026-12-06,14:11:12,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,30,,,,,,,,,,,,,,
