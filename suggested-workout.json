@@ -1,215 +1,134 @@
 {
-  "generated_at": "2026-12-01T17:20:00Z",
-  "coach_note": "Tue Dec 1 - Portofino, legs day. Recovery is strong: 9.1 h sleep, HRV 49 (avg 48), resting HR 46, readiness 94. Sunday was upper body plus the ride (which the watch logged as multisport - I've moved it onto the Peloton; it had 31 Zone 2 and 7 Zone 3 minutes, so the week's hard block is done). Yesterday was 5 miles of walking and push-ups. Legs were last loaded Friday at Admirals, so today: the Portofino leg press top set that's still open (125), extension, calves, hips, light hamstrings - then a 20-minute Peloton class to close out the week's 45 Zone 2 minutes. Push-ups are already past their weekly goal (192 of 140), so none today; planks, squats and lunges still need reps. And a correction on the pull-up machine: you were right that negatives on an assisted machine make no sense. Negatives belong on a bar (5th Street). Here, the progression is assisted pull-ups with less assist each time.",
+  "generated_at": "2026-12-06T01:30:00Z",
+  "coach_note": "Sat Dec 5 evening - 5th Street, light. You already walked 5.5 miles today (2 h 16 min, all Zone 1), and the shin was complaining earlier in the week, so nothing here loads the lower legs: no lunges, no squats, no dips. Upper body and core only, one working set per exercise, each stopped with a few reps in hand rather than at failure. About 25 minutes. Garmin is syncing again, by the way - the token fix took.",
   "exercises": [
     {
-      "machine_id": "pa05",
-      "gym_id": "portofino",
-      "machine": "Treadmill",
-      "gym": "Portofino Gym",
-      "room": "Aerobic Room",
-      "note": "Warm-up: 8 min easy walk, 3.0-3.3 mph, flat. Just enough to be warm for the leg press.",
+      "machine_id": "m1791726194462",
+      "gym_id": "5th-street-new",
+      "machine": "Row",
+      "gym": "5th Street (New)",
+      "room": "5th Street (New)",
+      "note": "One easy set, then one working set at the usual setting (20) - stop around 15, not at failure. Squeeze the shoulder blades, no leaning back.",
       "sets": [
         {
           "set": 1,
-          "duration_sec": 480
-        }
-      ]
-    },
-    {
-      "machine_id": "pw06",
-      "gym_id": "portofino",
-      "machine": "Seated Leg Press Machine",
-      "gym": "Portofino Gym",
-      "room": "Weight Room",
-      "note": "Warm-up at 85, then 125 AMRAP (115 x20 on Nov 23 with 'maybe 25' in you). Stop when the knees drift in or the back lifts.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": 85,
-          "reps": 12,
-          "variant": [
-            "lo-hi-wide"
-          ]
-        },
-        {
-          "set": 2,
-          "weight_lb": 125,
-          "reps": 18,
-          "variant": [
-            "lo-hi-wide"
-          ]
-        }
-      ]
-    },
-    {
-      "machine_id": "pm05",
-      "gym_id": "portofino",
-      "machine": "Seated Leg Extension Machine",
-      "gym": "Portofino Gym",
-      "room": "Machines Room",
-      "note": "90 x18 last time, with two stops. Warm-up, then 100 AMRAP, 1 s hold at the top.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": 60,
+          "weight_lb": 20,
           "reps": 12
         },
         {
           "set": 2,
-          "weight_lb": 100,
+          "weight_lb": 20,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "pm06",
-      "gym_id": "portofino",
-      "machine": "Seated Leg Curl Machine",
-      "gym": "Portofino Gym",
-      "room": "Machines Room",
-      "note": "Hamstrings easy: 2 x 12 at 50, slow on the return, 4-5 reps in hand. Not an AMRAP.",
+      "machine_id": "m1791726427962",
+      "gym_id": "5th-street-new",
+      "machine": "Chest Press",
+      "gym": "5th Street (New)",
+      "room": "5th Street (New)",
+      "note": "Same shape: easy set, then one at 40 stopped around 15.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 50,
+          "weight_lb": 40,
           "reps": 12
         },
         {
           "set": 2,
-          "weight_lb": 50,
-          "reps": 12
-        }
-      ]
-    },
-    {
-      "machine_id": "pw08",
-      "gym_id": "portofino",
-      "machine": "Plate-Loaded Seated Calf Raise",
-      "gym": "Portofino Gym",
-      "room": "Weight Room",
-      "note": "80 x20 on Nov 23. Warm-up at 60, then 90 AMRAP with a full stretch and a 1 s squeeze.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": 60,
+          "weight_lb": 40,
           "reps": 15
-        },
-        {
-          "set": 2,
-          "weight_lb": 90,
-          "reps": 20
         }
       ]
     },
     {
-      "machine_id": "pm11",
-      "gym_id": "portofino",
-      "machine": "Hip Abduction Machine",
-      "gym": "Portofino Gym",
-      "room": "Machines Room",
-      "note": "150 x15 on Nov 21 (stopped on the number). Warm-up at 105, then 150 AMRAP.",
+      "machine_id": "m1791726311318",
+      "gym_id": "5th-street-new",
+      "machine": "Pull Down",
+      "gym": "5th Street (New)",
+      "room": "5th Street (New)",
+      "note": "One easy set, one at 30 stopped around 15.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 105,
+          "weight_lb": 30,
           "reps": 12
         },
         {
           "set": 2,
-          "weight_lb": 150,
-          "reps": 18
+          "weight_lb": 30,
+          "reps": 15
         }
       ]
     },
     {
-      "machine_id": "pm12",
-      "gym_id": "portofino",
-      "machine": "Hip Adduction Machine",
-      "gym": "Portofino Gym",
-      "room": "Machines Room",
-      "note": "170 x15 on Nov 21. Warm-up at 125, then 170 AMRAP.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": 125,
-          "reps": 12
-        },
-        {
-          "set": 2,
-          "weight_lb": 170,
-          "reps": 18
-        }
-      ]
-    },
-    {
-      "machine_id": "pw01",
-      "gym_id": "portofino",
-      "machine": "Assisted Pullup & Dip Machine",
-      "gym": "Portofino Gym",
-      "room": "Weight Room",
-      "note": "Assisted pull-ups, corrected: the number is the assist, and less assist is the progression. -85 x8 on Nov 20; today -85 AMRAP, vertical grip, full hang at the bottom, chin over the bar. When that reaches 10, next time is -70.",
-      "sets": [
-        {
-          "set": 1,
-          "weight_lb": -100,
-          "reps": 6,
-          "variant": [
-            "vertical"
-          ]
-        },
-        {
-          "set": 2,
-          "weight_lb": -85,
-          "reps": 8,
-          "variant": [
-            "vertical"
-          ]
-        }
-      ]
-    },
-    {
-      "machine_id": "squats",
+      "machine_id": "m1795462545620",
       "gym_id": "generic",
-      "machine": "Squats",
+      "machine": "Dead Hang",
+      "gym": "Common Machines",
+      "room": "Bodyweight — Light Equipment",
+      "note": "Two hangs, shoulders packed, 30 s each - under the 40 you've done; tonight is maintenance. Feet off the ground only if the shin doesn't mind the landing; otherwise skip.",
+      "sets": [
+        {
+          "set": 1,
+          "duration_sec": 30
+        },
+        {
+          "set": 2,
+          "duration_sec": 30
+        }
+      ]
+    },
+    {
+      "machine_id": "push-ups",
+      "gym_id": "generic",
+      "machine": "Push Ups",
       "gym": "Common Machines",
       "room": "Bodyweight — No Equipment",
-      "note": "Week is at 60 of 140. One slow AMRAP (3 s down), then 20 normal.",
+      "note": "One flat set of 25 at a steady tempo and one incline close-grip set of 15. No decline tonight - the feet-up position loads the shin.",
       "sets": [
         {
           "set": 1,
           "reps": 25,
           "variant": [
-            "slow"
+            "regular"
           ]
         },
         {
           "set": 2,
+          "reps": 15,
+          "variant": [
+            "incline"
+          ]
+        }
+      ]
+    },
+    {
+      "machine_id": "m1791726559972",
+      "gym_id": "5th-street-new",
+      "machine": "Situp Bench",
+      "gym": "5th Street (New)",
+      "room": "5th Street (New)",
+      "note": "One set of 20, hands across the chest.",
+      "sets": [
+        {
+          "set": 1,
           "reps": 20
         }
       ]
     },
     {
-      "machine_id": "lunges",
-      "gym_id": "generic",
-      "machine": "Lunges",
-      "gym": "Common Machines",
-      "room": "Bodyweight — No Equipment",
-      "note": "Week is at 22 of 70. 2 x 12, both legs.",
+      "machine_id": "m1791726592348",
+      "gym_id": "5th-street-new",
+      "machine": "Reverse Situp",
+      "gym": "5th Street (New)",
+      "room": "5th Street (New)",
+      "note": "One set of 20.",
       "sets": [
         {
           "set": 1,
-          "reps": 12,
-          "variant": [
-            "both"
-          ]
-        },
-        {
-          "set": 2,
-          "reps": 12,
-          "variant": [
-            "both"
-          ]
+          "reps": 20
         }
       ]
     },
@@ -219,29 +138,11 @@
       "machine": "Elbow Planks",
       "gym": "Common Machines",
       "room": "Bodyweight — No Equipment",
-      "note": "Week is at 80 of 315 s. One AMRAP hold (100 last Monday), then 45 s.",
+      "note": "One 60 s hold to finish. Week's planks are at 135 of 315 s.",
       "sets": [
         {
           "set": 1,
-          "duration_sec": 100
-        },
-        {
-          "set": 2,
-          "duration_sec": 45
-        }
-      ]
-    },
-    {
-      "machine_id": "pa04",
-      "gym_id": "portofino",
-      "machine": "Peloton",
-      "gym": "Portofino Gym",
-      "room": "Aerobic Room",
-      "note": "Finisher: one 20-minute class, a low-impact or endurance ride rather than a HIIT one - the aim is to sit at 120-129 for most of it. Week needs 14 more Zone 2 minutes; nothing above 132 today, Sunday covered it.",
-      "sets": [
-        {
-          "set": 1,
-          "duration_sec": 1200
+          "duration_sec": 60
         }
       ]
     }
