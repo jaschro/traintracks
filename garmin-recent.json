@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-06T17:53:30Z",
+  "fetched_at": "2026-12-06T21:01:15Z",
   "today": "2026-12-06",
   "recent_activities": [
+    {
+      "activity_id": "25314171883",
+      "date": "2026-12-06",
+      "start_time": "13:52:04",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "duration_sec": 2488,
+      "distance_mi": 1.85,
+      "hr_avg_bpm": 92.0,
+      "hr_max_bpm": 124.0,
+      "active_kcal": 205.0,
+      "elevation_gain_ft": 39,
+      "speed_avg_mph": 2.68
+    },
     {
       "activity_id": "25304244828",
       "date": "2026-12-05",
@@ -228,13 +242,13 @@
     }
   ],
   "today_stats": {
-    "steps": 101,
-    "floors": 0.0,
+    "steps": 7372,
+    "floors": 4.03642,
     "resting_hr_bpm": 47,
-    "active_kcal": 0.0,
-    "body_battery": 92,
-    "stress_avg": 16,
-    "week_steps": 81360
+    "active_kcal": 261.0,
+    "body_battery": 61,
+    "stress_avg": 20,
+    "week_steps": 88631
   },
   "training_readiness": {
     "score": 91,
@@ -243,8 +257,8 @@
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 16380,
-    "week_vigorous_sec": 180
+    "week_moderate_sec": 18780,
+    "week_vigorous_sec": 420
   },
   "hrv": {
     "date": "2026-12-06",
@@ -265,7 +279,7 @@
   },
   "spo2_avg_pct": 91.0,
   "respiration": {
-    "waking_brpm": 15.0,
+    "waking_brpm": 16.0,
     "sleep_brpm": 14.0
   }
 }
