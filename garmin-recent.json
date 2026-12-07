@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:01:15Z",
+  "fetched_at": "2026-12-07T00:14:19Z",
   "today": "2026-12-06",
   "recent_activities": [
     {
@@ -242,13 +242,13 @@
     }
   ],
   "today_stats": {
-    "steps": 7372,
+    "steps": 7401,
     "floors": 4.03642,
     "resting_hr_bpm": 47,
-    "active_kcal": 261.0,
-    "body_battery": 61,
-    "stress_avg": 20,
-    "week_steps": 88631
+    "active_kcal": 262.0,
+    "body_battery": 59,
+    "stress_avg": 21,
+    "week_steps": 88660
   },
   "training_readiness": {
     "score": 91,
