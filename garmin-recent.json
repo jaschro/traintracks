@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T00:14:19Z",
-  "today": "2026-12-06",
+  "fetched_at": "2026-12-07T08:23:38Z",
+  "today": "2026-12-07",
   "recent_activities": [
     {
       "activity_id": "25314171883",
@@ -211,54 +211,26 @@
       "active_kcal": 594.0,
       "elevation_gain_ft": 52,
       "speed_avg_mph": 4.03
-    },
-    {
-      "activity_id": "25168462203",
-      "date": "2026-11-22",
-      "start_time": "20:29:39",
-      "type": "walking",
-      "name": "Miami Beach Walking",
-      "duration_sec": 2555,
-      "distance_mi": 2.17,
-      "hr_avg_bpm": 90.0,
-      "hr_max_bpm": 106.0,
-      "active_kcal": 218.0,
-      "elevation_gain_ft": 30,
-      "speed_avg_mph": 3.06
-    },
-    {
-      "activity_id": "25164240730",
-      "date": "2026-11-22",
-      "start_time": "09:08:41",
-      "type": "treadmill_running",
-      "name": "Treadmill Running",
-      "duration_sec": 4513,
-      "distance_mi": 3.74,
-      "hr_avg_bpm": 73.0,
-      "hr_max_bpm": 95.0,
-      "active_kcal": 219.0,
-      "elevation_gain_ft": null,
-      "speed_avg_mph": 2.99
     }
   ],
   "today_stats": {
-    "steps": 7401,
-    "floors": 4.03642,
+    "steps": 10652,
+    "floors": 4.70013,
     "resting_hr_bpm": 47,
-    "active_kcal": 262.0,
-    "body_battery": 59,
-    "stress_avg": 21,
-    "week_steps": 88660
+    "active_kcal": 303.0,
+    "body_battery": null,
+    "stress_avg": 25,
+    "week_steps": 80110
   },
   "training_readiness": {
-    "score": 91,
-    "level": "HIGH",
-    "feedback": "LISTEN_TO_YOUR_BODY"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 18780,
-    "week_vigorous_sec": 420
+    "week_moderate_sec": null,
+    "week_vigorous_sec": null
   },
   "hrv": {
     "date": "2026-12-06",
@@ -277,9 +249,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 93.0
   },
-  "spo2_avg_pct": 91.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 16.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": null,
+    "sleep_brpm": null
   }
 }
