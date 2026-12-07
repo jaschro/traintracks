@@ -2,6 +2,8 @@ id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,re
 emxdtgxcpo3401,2026-12-07,17:03:06,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,25,,,,,,,,,,,,,,
 emxdtgxcp14e02,2026-12-07,17:03:06,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,1,,,,,,,,,,,,,,
 emxdtgxcp3za03,2026-12-07,17:03:06,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,1,,,,,,,,,,,,,,
+emxdtk3dxhrs05,2026-12-07,17:05:33,portofino,Portofino Gym,machines,Machines Room,pm03,Seated Chest Press Machine,,1,55,15,,,,,,,,,,,,,,
+emxdtk3dx71606,2026-12-07,17:05:33,portofino,Portofino Gym,machines,Machines Room,pm03,Seated Chest Press Machine,,2,85,15,,,,,,,,,,,,,,
 emxc663u1kse04,2026-12-06,13:23:03,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,20,,,,,,,,,,,,,,
 emxc66b2dgfv06,2026-12-06,13:23:13,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxc66b2d06707,2026-12-06,13:23:13,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,1,,,,,,,,,,,,,,
