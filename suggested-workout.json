@@ -1,133 +1,140 @@
 {
-  "generated_at": "2026-12-06T01:30:00Z",
-  "coach_note": "Sat Dec 5 evening - 5th Street, light. You already walked 5.5 miles today (2 h 16 min, all Zone 1), and the shin was complaining earlier in the week, so nothing here loads the lower legs: no lunges, no squats, no dips. Upper body and core only, one working set per exercise, each stopped with a few reps in hand rather than at failure. About 25 minutes. Garmin is syncing again, by the way - the token fix took.",
+  "generated_at": "2026-12-07T16:40:00Z",
+  "coach_note": "Mon Dec 7 - Portofino. Zone 2 is at 0 of 45 min this week (weekend walks were all Zone 1), so start with a Peloton class held at 121-131 bpm. Then upper-body machines (last real upper day was Nov 29): an easy set and one working set each, stopped 1-2 reps short of failure. No lunges, squats or leg press today to spare the shin. Planks and one pushup set close those weekly goals.",
   "exercises": [
     {
-      "machine_id": "m1791726194462",
-      "gym_id": "5th-street-new",
-      "machine": "Row",
-      "gym": "5th Street (New)",
-      "room": "5th Street (New)",
-      "note": "One easy set, then one working set at the usual setting (20) - stop around 15, not at failure. Squeeze the shoulder blades, no leaning back.",
+      "machine_id": "pa04",
+      "gym_id": "portofino",
+      "machine": "Peloton",
+      "gym": "Portofino Gym",
+      "room": "Aerobic Room",
+      "note": "30-min endurance or low-impact class. Keep HR 121-131 for most of it; take the 45 if you feel good.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 20,
-          "reps": 12
+          "duration_sec": 1800
+        }
+      ]
+    },
+    {
+      "machine_id": "pm02",
+      "gym_id": "portofino",
+      "machine": "Seated Row Machine",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "115x15 was about max on Nov 29 - 110 with a rep or two left.",
+      "sets": [
+        {
+          "set": 1,
+          "weight_lb": 70,
+          "reps": 15
         },
         {
           "set": 2,
-          "weight_lb": 20,
+          "weight_lb": 110,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1791726427962",
-      "gym_id": "5th-street-new",
-      "machine": "Chest Press",
-      "gym": "5th Street (New)",
-      "room": "5th Street (New)",
-      "note": "Same shape: easy set, then one at 40 stopped around 15.",
+      "machine_id": "pw02",
+      "gym_id": "portofino",
+      "machine": "Lat Pulldown Machine",
+      "gym": "Portofino Gym",
+      "room": "Weight Room",
+      "variant": [
+        "tightv"
+      ],
+      "note": "Tight V grip. Last time 95x13 - aim for 15.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 40,
-          "reps": 12
+          "weight_lb": 60,
+          "reps": 15
         },
         {
           "set": 2,
-          "weight_lb": 40,
+          "weight_lb": 95,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1791726311318",
-      "gym_id": "5th-street-new",
-      "machine": "Pull Down",
-      "gym": "5th Street (New)",
-      "room": "5th Street (New)",
-      "note": "One easy set, one at 30 stopped around 15.",
+      "machine_id": "pm03",
+      "gym_id": "portofino",
+      "machine": "Seated Chest Press Machine",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "85x12 on Nov 20 - try for 15.",
       "sets": [
         {
           "set": 1,
-          "weight_lb": 30,
-          "reps": 12
+          "weight_lb": 55,
+          "reps": 15
         },
         {
           "set": 2,
-          "weight_lb": 30,
+          "weight_lb": 85,
           "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1795462545620",
-      "gym_id": "generic",
-      "machine": "Dead Hang",
-      "gym": "Common Machines",
-      "room": "Bodyweight — Light Equipment",
-      "note": "Two hangs, shoulders packed, 30 s each - under the 40 you've done; tonight is maintenance. Feet off the ground only if the shin doesn't mind the landing; otherwise skip.",
+      "machine_id": "pm08",
+      "gym_id": "portofino",
+      "machine": "Seated Shoulder Press",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "note": "65 only gave 7 reps, so 55 for a solid 12.",
       "sets": [
         {
           "set": 1,
-          "duration_sec": 30
+          "weight_lb": 45,
+          "reps": 15
         },
         {
           "set": 2,
-          "duration_sec": 30
+          "weight_lb": 55,
+          "reps": 12
         }
       ]
     },
     {
-      "machine_id": "push-ups",
-      "gym_id": "generic",
-      "machine": "Push Ups",
-      "gym": "Common Machines",
-      "room": "Bodyweight — No Equipment",
-      "note": "One flat set of 25 at a steady tempo and one incline close-grip set of 15. No decline tonight - the feet-up position loads the shin.",
+      "machine_id": "m1782480059048",
+      "gym_id": "portofino",
+      "machine": "Rear Deltoid",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
       "sets": [
         {
           "set": 1,
-          "reps": 25,
-          "variant": [
-            "regular"
-          ]
+          "weight_lb": 55,
+          "reps": 15
         },
         {
           "set": 2,
-          "reps": 15,
-          "variant": [
-            "incline"
-          ]
+          "weight_lb": 85,
+          "reps": 15
         }
       ]
     },
     {
-      "machine_id": "m1791726559972",
-      "gym_id": "5th-street-new",
-      "machine": "Situp Bench",
-      "gym": "5th Street (New)",
-      "room": "5th Street (New)",
-      "note": "One set of 20, hands across the chest.",
+      "machine_id": "pm01",
+      "gym_id": "portofino",
+      "machine": "Adjustable Decline Abdominal Bench",
+      "gym": "Portofino Gym",
+      "room": "Machines Room",
+      "variant": [
+        "pos1"
+      ],
+      "note": "Position 1.",
       "sets": [
         {
           "set": 1,
           "reps": 20
-        }
-      ]
-    },
-    {
-      "machine_id": "m1791726592348",
-      "gym_id": "5th-street-new",
-      "machine": "Reverse Situp",
-      "gym": "5th Street (New)",
-      "room": "5th Street (New)",
-      "note": "One set of 20.",
-      "sets": [
+        },
         {
-          "set": 1,
+          "set": 2,
           "reps": 20
         }
       ]
@@ -136,13 +143,47 @@
       "machine_id": "elbow-planks",
       "gym_id": "generic",
       "machine": "Elbow Planks",
-      "gym": "Common Machines",
+      "gym": "Generic",
       "room": "Bodyweight — No Equipment",
-      "note": "One 60 s hold to finish. Week's planks are at 135 of 315 s.",
       "sets": [
         {
           "set": 1,
-          "duration_sec": 60
+          "duration_sec": 75
+        }
+      ]
+    },
+    {
+      "machine_id": "side-planks",
+      "gym_id": "generic",
+      "machine": "Side Planks",
+      "gym": "Generic",
+      "room": "Bodyweight — No Equipment",
+      "note": "One per side - closes the plank goal.",
+      "sets": [
+        {
+          "set": 1,
+          "duration_sec": 35
+        },
+        {
+          "set": 2,
+          "duration_sec": 35
+        }
+      ]
+    },
+    {
+      "machine_id": "push-ups",
+      "gym_id": "generic",
+      "machine": "Push Ups",
+      "gym": "Generic",
+      "room": "Bodyweight — No Equipment",
+      "variant": [
+        "incline"
+      ],
+      "note": "One set takes you past 140 for the week.",
+      "sets": [
+        {
+          "set": 1,
+          "reps": 15
         }
       ]
     }
