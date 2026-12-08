@@ -1,9 +1,11 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emxf305oq3wn01,2026-12-08,12:53:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,721,12.02,0.65,,,,82,25334190086,12.02,,,,,Miami Beach walk (Garmin 25334190086; 0.65 mi). All Zone 1 - max minute HR ~86 (Karvonen RHR 46 / max 168).
 emxf0jplthra04,2026-12-08,13:08:59,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxf0jpltna905,2026-12-08,13:08:59,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,20,,,,,,,,,,,,,,
 emxf0jbbpcnd01,2026-12-08,13:08:40,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,10,,,,,,,,,,,,,,
 emxf0jbbppic02,2026-12-08,13:08:40,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,2,,10,,,,,,,,,,,,,,
 emxf0lmn2jdu07,2026-12-08,13:08:40,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,3,,10,,,,,,,,,,,,,,
+emxf305oqgiy02,2026-12-08,13:11:00,generic,Common Machines,outdoor-activities,Outdoor Activities,jog,Jog,,1,,,2663,44.38,2.85,,,,129,25334778497,2.38,29,12,1,,Miami Beach Jog (Garmin 25334778497; 2.85 mi; +79 ft). Karvonen zones from cardio-minutes (RHR 46 / max 168); warmup below Z1 counted in zone1.
 emxf2yybba1t09,2026-12-08,14:16:49,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,50,,,,,,,,,,,,,,
 emxf2yybb9ii0a,2026-12-08,14:16:49,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,1,,,,,,,,,,,,,,
 emxf2yybbqn90b,2026-12-08,14:16:49,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,1,,,,,,,,,,,,,,
