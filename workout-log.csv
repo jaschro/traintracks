@@ -1,4 +1,6 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emxf0jbbpcnd01,2026-12-08,13:08:40,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,10,,,,,,,,,,,,,,
+emxf0jbbppic02,2026-12-08,13:08:40,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,2,,10,,,,,,,,,,,,,,
 emxdubdne3o001,2026-12-07,09:22:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,3014,50.23,2.14,,,,78,25320962045,50.13,,,,,Miami Beach walk (Garmin 25320962045; 2.14 mi; +30 ft). All Zone 1 - max minute HR ~96 (Karvonen RHR 46 / max 168).
 emxdtgxcpo3401,2026-12-07,17:03:06,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,25,,,,,,,,,,,,,,
 emxdtgxcp14e02,2026-12-07,17:03:06,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,1,,,,,,,,,,,,,,
