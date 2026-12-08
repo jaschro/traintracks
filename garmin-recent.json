@@ -1,7 +1,35 @@
 {
-  "fetched_at": "2026-12-08T10:56:36Z",
+  "fetched_at": "2026-12-08T19:17:36Z",
   "today": "2026-12-08",
   "recent_activities": [
+    {
+      "activity_id": "25334778497",
+      "date": "2026-12-08",
+      "start_time": "13:11:11",
+      "type": "other",
+      "name": "Miami Beach Jog",
+      "duration_sec": 2663,
+      "distance_mi": 2.85,
+      "hr_avg_bpm": 129.0,
+      "hr_max_bpm": 169.0,
+      "active_kcal": 474.0,
+      "elevation_gain_ft": 79,
+      "speed_avg_mph": 3.85
+    },
+    {
+      "activity_id": "25334190086",
+      "date": "2026-12-08",
+      "start_time": "12:53:24",
+      "type": "walking",
+      "name": "Miami Beach Walking",
+      "duration_sec": 716,
+      "distance_mi": 0.65,
+      "hr_avg_bpm": 82.0,
+      "hr_max_bpm": 89.0,
+      "active_kcal": 66.0,
+      "elevation_gain_ft": null,
+      "speed_avg_mph": 3.28
+    },
     {
       "activity_id": "25325617405",
       "date": "2026-12-07",
@@ -228,44 +256,44 @@
     }
   ],
   "today_stats": {
-    "steps": 49,
+    "steps": 4308,
     "floors": 0.0,
-    "resting_hr_bpm": 50,
-    "active_kcal": 0.0,
-    "body_battery": 11,
-    "stress_avg": 50,
-    "week_steps": 78269
+    "resting_hr_bpm": 45,
+    "active_kcal": 159.0,
+    "body_battery": 62,
+    "stress_avg": 24,
+    "week_steps": 82528
   },
   "training_readiness": {
-    "score": null,
-    "level": null,
-    "feedback": null
+    "score": 59,
+    "level": "MODERATE",
+    "feedback": "RECOVERY_IN_PROGRESS"
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 2520,
-    "week_vigorous_sec": 2160
+    "week_moderate_sec": 3360,
+    "week_vigorous_sec": 2580
   },
   "hrv": {
-    "date": "2026-12-07",
-    "weekly_avg_ms": 52,
-    "last_night_ms": 40,
+    "date": "2026-12-08",
+    "weekly_avg_ms": 49,
+    "last_night_ms": 45,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-07",
-    "sleep_sec": 22788,
-    "score": 80,
-    "deep_sec": 4500,
-    "light_sec": 12960,
-    "rem_sec": 5340,
-    "awake_sec": 1320,
+    "date": "2026-12-08",
+    "sleep_sec": 27300,
+    "score": 91,
+    "deep_sec": 5580,
+    "light_sec": 17520,
+    "rem_sec": 4200,
+    "awake_sec": 120,
     "respiration_brpm": 14.0,
-    "spo2_pct": 94.0
+    "spo2_pct": 95.0
   },
-  "spo2_avg_pct": 95.0,
+  "spo2_avg_pct": 94.0,
   "respiration": {
-    "waking_brpm": 17.0,
-    "sleep_brpm": null
+    "waking_brpm": 15.0,
+    "sleep_brpm": 14.0
   }
 }
