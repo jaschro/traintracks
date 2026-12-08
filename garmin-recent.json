@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-07T22:26:39Z",
+  "fetched_at": "2026-12-08T02:17:06Z",
   "today": "2026-12-07",
   "recent_activities": [
+    {
+      "activity_id": "25325617405",
+      "date": "2026-12-07",
+      "start_time": "17:50:12",
+      "type": "indoor_cycling",
+      "name": "Indoor Cycling",
+      "duration_sec": 2519,
+      "distance_mi": null,
+      "hr_avg_bpm": 120.0,
+      "hr_max_bpm": 132.0,
+      "active_kcal": 421.0,
+      "elevation_gain_ft": null,
+      "speed_avg_mph": null
+    },
     {
       "activity_id": "25320962045",
       "date": "2026-12-07",
@@ -228,23 +242,23 @@
     }
   ],
   "today_stats": {
-    "steps": 6079,
+    "steps": 9420,
     "floors": 3.0,
     "resting_hr_bpm": 46,
-    "active_kcal": 158.0,
-    "body_battery": 69,
-    "stress_avg": 20,
-    "week_steps": 86189
+    "active_kcal": 592.0,
+    "body_battery": 26,
+    "stress_avg": 27,
+    "week_steps": 89530
   },
   "training_readiness": {
-    "score": 94,
-    "level": "HIGH",
-    "feedback": "EXCELLENT_RECOVERY"
+    "score": 70,
+    "level": "MODERATE",
+    "feedback": "RECOVERY_IN_PROGRESS"
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 2160,
-    "week_vigorous_sec": 0
+    "week_moderate_sec": 2520,
+    "week_vigorous_sec": 2160
   },
   "hrv": {
     "date": "2026-12-07",
@@ -265,7 +279,7 @@
   },
   "spo2_avg_pct": 94.0,
   "respiration": {
-    "waking_brpm": 16.0,
+    "waking_brpm": 15.0,
     "sleep_brpm": 14.0
   }
 }
