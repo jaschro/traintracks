@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T23:35:00Z",
-  "today": "2026-12-08",
+  "fetched_at": "2026-12-09T11:25:34Z",
+  "today": "2026-12-09",
   "recent_activities": [
     {
       "activity_id": "25334778497",
@@ -225,59 +225,31 @@
       "active_kcal": 349.0,
       "elevation_gain_ft": null,
       "speed_avg_mph": null
-    },
-    {
-      "activity_id": "25188895477",
-      "date": "2026-11-24",
-      "start_time": "15:11:55",
-      "type": "cycling",
-      "name": "Miami Beach Cycling",
-      "duration_sec": 2805,
-      "distance_mi": 7.21,
-      "hr_avg_bpm": 98.0,
-      "hr_max_bpm": 118.0,
-      "active_kcal": 285.0,
-      "elevation_gain_ft": 69,
-      "speed_avg_mph": 9.26
-    },
-    {
-      "activity_id": "25186470404",
-      "date": "2026-11-24",
-      "start_time": "11:36:31",
-      "type": "cycling",
-      "name": "Miami Beach Cycling",
-      "duration_sec": 3835,
-      "distance_mi": 10.22,
-      "hr_avg_bpm": 96.0,
-      "hr_max_bpm": 124.0,
-      "active_kcal": 354.0,
-      "elevation_gain_ft": 128,
-      "speed_avg_mph": 9.59
     }
   ],
   "today_stats": {
-    "steps": 11084,
+    "steps": 53,
     "floors": 0.0,
-    "resting_hr_bpm": 45,
-    "active_kcal": 561.0,
-    "body_battery": 49,
-    "stress_avg": 25,
-    "week_steps": 89304
+    "resting_hr_bpm": 49,
+    "active_kcal": 0.0,
+    "body_battery": 25,
+    "stress_avg": 37,
+    "week_steps": 78893
   },
   "training_readiness": {
-    "score": 59,
-    "level": "MODERATE",
-    "feedback": "RECOVERY_IN_PROGRESS"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 3720,
-    "week_vigorous_sec": 4800
+    "week_moderate_sec": 3840,
+    "week_vigorous_sec": 4860
   },
   "hrv": {
-    "date": "2026-12-08",
-    "weekly_avg_ms": 49,
-    "last_night_ms": 45,
+    "date": "2026-12-09",
+    "weekly_avg_ms": 47,
+    "last_night_ms": null,
     "status": "BALANCED"
   },
   "sleep": {
@@ -291,9 +263,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 95.0
   },
-  "spo2_avg_pct": 94.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 15.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": 16.0,
+    "sleep_brpm": null
   }
 }
