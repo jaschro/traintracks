@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-10T03:04:08Z",
-  "today": "2026-12-09",
+  "fetched_at": "2026-12-10T18:14:24Z",
+  "today": "2026-12-10",
   "recent_activities": [
     {
       "activity_id": "25334778497",
@@ -211,35 +211,21 @@
       "active_kcal": 164.0,
       "elevation_gain_ft": 52,
       "speed_avg_mph": 5.16
-    },
-    {
-      "activity_id": "25199742270",
-      "date": "2026-11-25",
-      "start_time": "15:45:05",
-      "type": "indoor_cycling",
-      "name": "Indoor Cycling",
-      "duration_sec": 1928,
-      "distance_mi": null,
-      "hr_avg_bpm": 124.0,
-      "hr_max_bpm": 148.0,
-      "active_kcal": 349.0,
-      "elevation_gain_ft": null,
-      "speed_avg_mph": null
     }
   ],
   "today_stats": {
-    "steps": 6644,
+    "steps": 127,
     "floors": 0.0,
-    "resting_hr_bpm": 49,
-    "active_kcal": 147.0,
-    "body_battery": 29,
-    "stress_avg": 30,
-    "week_steps": 85484
+    "resting_hr_bpm": 47,
+    "active_kcal": 0.0,
+    "body_battery": 79,
+    "stress_avg": 21,
+    "week_steps": 76752
   },
   "training_readiness": {
-    "score": 66,
-    "level": "MODERATE",
-    "feedback": "GOOD_SLEEP_HISTORY"
+    "score": 78,
+    "level": "HIGH",
+    "feedback": "WELL_RECOVERED"
   },
   "vo2max": 42.0,
   "intensity": {
@@ -247,25 +233,25 @@
     "week_vigorous_sec": 4860
   },
   "hrv": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "weekly_avg_ms": 47,
     "last_night_ms": 45,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-09",
-    "sleep_sec": 21120,
-    "score": 71,
-    "deep_sec": 4620,
-    "light_sec": 14580,
-    "rem_sec": 1920,
-    "awake_sec": 120,
+    "date": "2026-12-10",
+    "sleep_sec": 34440,
+    "score": 81,
+    "deep_sec": 4680,
+    "light_sec": 25320,
+    "rem_sec": 4440,
+    "awake_sec": 1800,
     "respiration_brpm": 14.0,
-    "spo2_pct": 96.0
+    "spo2_pct": 95.0
   },
-  "spo2_avg_pct": 95.0,
+  "spo2_avg_pct": 94.0,
   "respiration": {
-    "waking_brpm": 14.0,
+    "waking_brpm": 16.0,
     "sleep_brpm": 14.0
   }
 }
