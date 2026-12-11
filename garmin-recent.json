@@ -1,7 +1,35 @@
 {
-  "fetched_at": "2026-12-10T18:14:24Z",
-  "today": "2026-12-10",
+  "fetched_at": "2026-12-11T07:05:31Z",
+  "today": "2026-12-11",
   "recent_activities": [
+    {
+      "activity_id": "25359112729",
+      "date": "2026-12-10",
+      "start_time": "19:42:02",
+      "type": "walking",
+      "name": "Laguna Beach Walking",
+      "duration_sec": 4777,
+      "distance_mi": 3.23,
+      "hr_avg_bpm": 86.0,
+      "hr_max_bpm": 116.0,
+      "active_kcal": 359.0,
+      "elevation_gain_ft": 292,
+      "speed_avg_mph": 2.43
+    },
+    {
+      "activity_id": "25355710930",
+      "date": "2026-12-10",
+      "start_time": "09:58:39",
+      "type": "walking",
+      "name": "Laguna Beach Walking",
+      "duration_sec": 3579,
+      "distance_mi": 2.68,
+      "hr_avg_bpm": 85.0,
+      "hr_max_bpm": 121.0,
+      "active_kcal": 287.0,
+      "elevation_gain_ft": 197,
+      "speed_avg_mph": 2.7
+    },
     {
       "activity_id": "25334778497",
       "date": "2026-12-08",
@@ -197,39 +225,25 @@
       "active_kcal": 135.0,
       "elevation_gain_ft": 7,
       "speed_avg_mph": 3.0
-    },
-    {
-      "activity_id": "25207258842",
-      "date": "2026-11-26",
-      "start_time": "11:09:52",
-      "type": "other",
-      "name": "Miami Beach Jog",
-      "duration_sec": 861,
-      "distance_mi": 1.23,
-      "hr_avg_bpm": 131.0,
-      "hr_max_bpm": 166.0,
-      "active_kcal": 164.0,
-      "elevation_gain_ft": 52,
-      "speed_avg_mph": 5.16
     }
   ],
   "today_stats": {
-    "steps": 127,
-    "floors": 0.0,
+    "steps": 22812,
+    "floors": 48.65978,
     "resting_hr_bpm": 47,
-    "active_kcal": 0.0,
-    "body_battery": 79,
-    "stress_avg": 21,
-    "week_steps": 76752
+    "active_kcal": 603.0,
+    "body_battery": null,
+    "stress_avg": 28,
+    "week_steps": 97166
   },
   "training_readiness": {
-    "score": 78,
-    "level": "HIGH",
-    "feedback": "WELL_RECOVERED"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 3840,
+    "week_moderate_sec": 9540,
     "week_vigorous_sec": 4860
   },
   "hrv": {
@@ -249,9 +263,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 95.0
   },
-  "spo2_avg_pct": 94.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 16.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": null,
+    "sleep_brpm": null
   }
 }
