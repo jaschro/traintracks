@@ -1,4 +1,7 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emxjbhmhbzi601,2026-12-11,10:26:22,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,25,,,,,,,,,,,,,,
+emxjbhmhb3ku02,2026-12-11,10:26:22,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,25,,,,,,,,,,,,,,
+emxjbhmhbgpp03,2026-12-11,10:26:22,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,0,,,,,,,,,,,,,,
 emxhyw172r9103,2026-12-10,11:45:53,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,20,,,,,,,,,,,,,,
 emxin67ichn501,2026-12-10,12:58:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,3715,61.92,2.68,,,,85,25355710930,61.9,,,,,Laguna Beach walk (Garmin 25355710930; 2.68 mi; +197 ft). All Zone 1 - max minute HR ~111 (Karvonen RHR 46 / max 168).
 emxin67icjib02,2026-12-10,22:42:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,5028,83.8,3.23,,,,86,25359112729,83.73,,,,,Laguna Beach walk (Garmin 25359112729; 3.23 mi; +292 ft). All Zone 1 - max minute HR ~112 (Karvonen RHR 46 / max 168).
