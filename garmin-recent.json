@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-12T02:36:06Z",
-  "today": "2026-12-11",
+  "fetched_at": "2026-12-12T18:16:13Z",
+  "today": "2026-12-12",
   "recent_activities": [
     {
       "activity_id": "25359112729",
@@ -211,33 +211,19 @@
       "active_kcal": 483.0,
       "elevation_gain_ft": null,
       "speed_avg_mph": null
-    },
-    {
-      "activity_id": "25218742263",
-      "date": "2026-11-27",
-      "start_time": "14:10:24",
-      "type": "walking",
-      "name": "Jupiter Walking",
-      "duration_sec": 1573,
-      "distance_mi": 1.31,
-      "hr_avg_bpm": 84.0,
-      "hr_max_bpm": 96.0,
-      "active_kcal": 135.0,
-      "elevation_gain_ft": 7,
-      "speed_avg_mph": 3.0
     }
   ],
   "today_stats": {
-    "steps": 3297,
-    "floors": 1.14337,
+    "steps": 328,
+    "floors": 0.0,
     "resting_hr_bpm": 47,
-    "active_kcal": 47.0,
-    "body_battery": 50,
-    "stress_avg": 25,
-    "week_steps": 100648
+    "active_kcal": 2.0,
+    "body_battery": 91,
+    "stress_avg": 18,
+    "week_steps": 95328
   },
   "training_readiness": {
-    "score": 88,
+    "score": 93,
     "level": "HIGH",
     "feedback": "WELL_RECOVERED"
   },
@@ -247,25 +233,25 @@
     "week_vigorous_sec": 4860
   },
   "hrv": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "weekly_avg_ms": 47,
-    "last_night_ms": 56,
+    "last_night_ms": 52,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-11",
-    "sleep_sec": 27720,
-    "score": 90,
-    "deep_sec": 7020,
-    "light_sec": 17100,
-    "rem_sec": 3600,
-    "awake_sec": 300,
-    "respiration_brpm": 13.0,
-    "spo2_pct": 93.0
+    "date": "2026-12-12",
+    "sleep_sec": 32160,
+    "score": 93,
+    "deep_sec": 6480,
+    "light_sec": 17820,
+    "rem_sec": 7860,
+    "awake_sec": 1380,
+    "respiration_brpm": 14.0,
+    "spo2_pct": 94.0
   },
   "spo2_avg_pct": 93.0,
   "respiration": {
-    "waking_brpm": 14.0,
-    "sleep_brpm": 13.0
+    "waking_brpm": 13.0,
+    "sleep_brpm": 14.0
   }
 }
