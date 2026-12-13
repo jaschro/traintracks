@@ -1,4 +1,7 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emxm62f8qp6y01,2026-12-13,10:17:53,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,0,,,,,,,,,,,,,,
+emxm62f8q9d302,2026-12-13,10:17:53,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,0,,,,,,,,,,,,,,
+emxm62f8q06t03,2026-12-13,10:17:53,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,30,,,,,,,,,,,,,,
 emxkmwoksnxp01,2026-12-12,08:33:47,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,20,,,,,,,,,,,,,,
 emxkmwoksfjv02,2026-12-12,08:33:47,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,2,,0,,,,,,,,,,,,,,
 emxkmwoksuhp03,2026-12-12,08:33:47,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,0,,,,,,,,,,,,,,
