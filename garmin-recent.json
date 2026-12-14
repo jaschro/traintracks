@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-13T07:37:19Z",
+  "fetched_at": "2026-12-14T00:55:50Z",
   "today": "2026-12-13",
   "recent_activities": [
+    {
+      "activity_id": "25386250023",
+      "date": "2026-12-13",
+      "start_time": "09:51:35",
+      "type": "walking",
+      "name": "Los Angeles Walking",
+      "duration_sec": 3242,
+      "distance_mi": 2.69,
+      "hr_avg_bpm": 89.0,
+      "hr_max_bpm": 121.0,
+      "active_kcal": 324.0,
+      "elevation_gain_ft": 59,
+      "speed_avg_mph": 2.99
+    },
     {
       "activity_id": "25359112729",
       "date": "2026-12-10",
@@ -214,44 +228,44 @@
     }
   ],
   "today_stats": {
-    "steps": 2256,
-    "floors": 1.10827,
-    "resting_hr_bpm": 47,
-    "active_kcal": 23.0,
-    "body_battery": null,
-    "stress_avg": 22,
-    "week_steps": 74645
+    "steps": 8477,
+    "floors": 8.0,
+    "resting_hr_bpm": 46,
+    "active_kcal": 310.0,
+    "body_battery": 55,
+    "stress_avg": 25,
+    "week_steps": 84147
   },
   "training_readiness": {
-    "score": null,
-    "level": null,
-    "feedback": null
+    "score": 100,
+    "level": "PRIME",
+    "feedback": "AT_YOUR_BEST"
   },
   "vo2max": 42.0,
   "intensity": {
-    "week_moderate_sec": 9540,
-    "week_vigorous_sec": 4860
+    "week_moderate_sec": 11940,
+    "week_vigorous_sec": 5580
   },
   "hrv": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "weekly_avg_ms": 47,
-    "last_night_ms": 52,
+    "last_night_ms": 47,
     "status": "BALANCED"
   },
   "sleep": {
-    "date": "2026-12-12",
-    "sleep_sec": 32160,
+    "date": "2026-12-13",
+    "sleep_sec": 27360,
     "score": 93,
-    "deep_sec": 6480,
-    "light_sec": 17820,
-    "rem_sec": 7860,
-    "awake_sec": 1380,
+    "deep_sec": 6420,
+    "light_sec": 15900,
+    "rem_sec": 5040,
+    "awake_sec": 60,
     "respiration_brpm": 14.0,
-    "spo2_pct": 94.0
+    "spo2_pct": 95.0
   },
-  "spo2_avg_pct": null,
+  "spo2_avg_pct": 94.0,
   "respiration": {
-    "waking_brpm": null,
-    "sleep_brpm": null
+    "waking_brpm": 16.0,
+    "sleep_brpm": 14.0
   }
 }
