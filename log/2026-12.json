@@ -1,4 +1,6 @@
 [
+{"reps":30,"variant":["regular"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Push Ups","time":"00:06:51","notes":"","id":"emxwtby9r55y01","set":1,"date":"2026-12-20","machine_id":"push-ups","gym_id":"generic"},
+{"reps":20,"variant":["decline"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Push Ups","time":"00:06:51","notes":"","id":"emxwtby9rfdg02","set":2,"date":"2026-12-20","machine_id":"push-ups","gym_id":"generic"},
 {"reps":20,"variant":["slow"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Squats","time":"10:18:05","notes":"","id":"emxm62ocppmc05","set":1,"date":"2026-12-13","machine_id":"squats","gym_id":"generic"},
 {"reps":20,"variant":["slow"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Squats","time":"10:18:05","notes":"","id":"emxm62ocpqi906","set":2,"date":"2026-12-13","machine_id":"squats","gym_id":"generic"},
 {"reps":10,"variant":["both"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Lunges","time":"10:18:19","notes":"","id":"emxm62yqgpu808","set":1,"date":"2026-12-13","machine_id":"lunges","gym_id":"generic"},
