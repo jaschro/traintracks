@@ -1,9 +1,9 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
-emxwtck19cn606,2026-12-21,00:07:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,30,,,,,,,,,,,,,,
-emxwtck19iu707,2026-12-21,00:07:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,right,2,,30,,,,,,,,,,,,,,
 emxwtby9r55y01,2026-12-20,00:06:51,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,1,,30,,,,,,,,,,,,,,
 emxwtby9rfdg02,2026-12-20,00:06:51,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,2,,20,,,,,,,,,,,,,,
 emxwtc8vfinj04,2026-12-20,00:07:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,high-planks,High Planks,,1,,,100,1.67,,,,,,,,,,,,
+emxwtck19cn606,2026-12-20,00:07:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,30,,,,,,,,,,,,,,
+emxwtck19iu707,2026-12-20,00:07:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,right,2,,30,,,,,,,,,,,,,,
 emxm62ocppmc05,2026-12-13,10:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxm62ocpqi906,2026-12-13,10:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,20,,,,,,,,,,,,,,
 emxm62yqgpu808,2026-12-13,10:18:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,10,,,,,,,,,,,,,,
