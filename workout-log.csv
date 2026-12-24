@@ -1,4 +1,5 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emy12agqpckf03,2026-12-23,09:27:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,1785,29.75,1.58,,,,81,25484484730,29.75,,,,,Miami Beach walk (Garmin 25484484730; 1.58 mi; +52 ft). All Zone 1 - max minute HR ~87 (Karvonen RHR 46 / max 168).
 emy0r18897yf01,2026-12-23,18:13:36,5th-street-new,5th Street (New),main,5th Street (New),m1791727070548,Pull Down,,1,20,15,,,,,,,,,,,,,,
 emy0r1889ibj02,2026-12-23,18:13:36,5th-street-new,5th Street (New),main,5th Street (New),m1791727070548,Pull Down,,2,30,15,,,,,,,,,,,,,,
 emy0r8citpab07,2026-12-23,18:19:08,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,25,,,,,,,,,,,,,,
@@ -20,6 +21,7 @@ emy0rrtms8li0r,2026-12-23,18:34:17,5th-street-new,5th Street (New),main,5th Stre
 emy0run603ur0t,2026-12-23,18:36:28,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,elbow-planks,Elbow Planks,,1,,,70,1.17,,,,,,,,,,,,
 emy0rzixo3mh0v,2026-12-23,18:40:16,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,left,1,,35,,,,,,,,,,,,,,
 emy0rzixoe990w,2026-12-23,18:40:16,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,m1794718776135,Side Leg Lifts,right,2,,35,,,,,,,,,,,,,,
+emy12agqpim802,2026-12-22,17:35:00,generic,Common Machines,outdoor-activities,Outdoor Activities,jog,Jog,,1,,,3382,56.37,3.57,,,,117,25478501154,23.37,33,,,,Miami Beach Jog (Garmin 25478501154; 3.57 mi; +72 ft). Karvonen zones from cardio-minutes (RHR 46 / max 168); warmup below Z1 counted in zone1.
 emxzd0uelkcj01,2026-12-22,18:53:37,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxzd0uelkhu02,2026-12-22,18:53:37,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,10,,,,,,,,,,,,,,
 emxxtzliysjv01,2026-12-21,17:13:00,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,20,,,,,,,,,,,,,,
@@ -56,6 +58,7 @@ emxwto8fo4ez0b,2026-12-20,00:16:24,generic,Common Machines,bodyweight-no-equipme
 emxwtuwaab1l0f,2026-12-20,00:21:35,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,20,,,,,,,,,,,,,,
 emxwtuwaarht0g,2026-12-20,00:21:35,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,2,,20,,,,,,,,,,,,,,
 emxxuxi15l7i0c,2026-12-20,17:39:22,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,20,,,,,,,,,,,,,,
+emy12agqpsek01,2026-12-15,11:39:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,3274,54.57,1.88,,,,78,25405665291,54.57,,,,,New York walk (Garmin 25405665291; 1.88 mi; +108 ft). All Zone 1 - max minute HR ~107 (Karvonen RHR 46 / max 168).
 emxm62ocppmc05,2026-12-13,10:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emxm62ocpqi906,2026-12-13,10:18:05,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,20,,,,,,,,,,,,,,
 emxm62yqgpu808,2026-12-13,10:18:19,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,10,,,,,,,,,,,,,,
