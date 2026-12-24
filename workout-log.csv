@@ -1,4 +1,5 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emy24zd0incu01,2026-12-24,17:31:50,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,elbow-planks,Elbow Planks,,1,,,60,1,,,,,,,,,,,,
 emy12agqpckf03,2026-12-23,09:27:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,1785,29.75,1.58,,,,81,25484484730,29.75,,,,,Miami Beach walk (Garmin 25484484730; 1.58 mi; +52 ft). All Zone 1 - max minute HR ~87 (Karvonen RHR 46 / max 168).
 emy0r18897yf01,2026-12-23,18:13:36,5th-street-new,5th Street (New),main,5th Street (New),m1791727070548,Pull Down,,1,20,15,,,,,,,,,,,,,,
 emy0r1889ibj02,2026-12-23,18:13:36,5th-street-new,5th Street (New),main,5th Street (New),m1791727070548,Pull Down,,2,30,15,,,,,,,,,,,,,,
