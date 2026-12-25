@@ -1,6 +1,13 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
 emy3644lgcdv01,2026-12-25,10:51:18,5th-street-new,5th Street (New),main,5th Street (New),m1791726491514,Slant Press,,1,15,15,,,,,,,,,,,,,,
 emy3644lgqyo02,2026-12-25,10:51:18,5th-street-new,5th Street (New),main,5th Street (New),m1791726491514,Slant Press,,2,25,10,,,,,,,,,,,,,,
+emy36ateqw6804,2026-12-25,10:56:30,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline; regular,1,,25,,,,,,,,,,,,,,
+emy36ateqpyo05,2026-12-25,10:56:30,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,regular,2,,20,,,,,,,,,,,,,,
+emy36ateq2fz06,2026-12-25,10:56:30,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,decline,3,,15,,,,,,,,,,,,,,
+emy36b08fepu08,2026-12-25,10:56:39,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,30,,,,,,,,,,,,,,
+emy36b9dt0zp0a,2026-12-25,10:56:51,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,lunges,Lunges,both,1,,20,,,,,,,,,,,,,,
+emy36bg8a89j0c,2026-12-25,10:57:00,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
+emy36bg8asng0d,2026-12-25,10:57:00,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,2,,20,,,,,,,,,,,,,,
 emy24zd0incu01,2026-12-24,17:31:50,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,elbow-planks,Elbow Planks,,1,,,60,1,,,,,,,,,,,,
 emy251duj1rz03,2026-12-24,17:33:24,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,4500,75,2,,,,,,,,,,,Long walk up the sand
 emy2561s2au705,2026-12-24,17:37:02,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,15,,,,,,,,,,,,,,
