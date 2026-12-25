@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T17:05:09Z",
+  "fetched_at": "2026-12-25T18:43:53Z",
   "today": "2026-12-25",
   "recent_activities": [
     {
@@ -88,13 +88,13 @@
     }
   ],
   "today_stats": {
-    "steps": 9019,
-    "floors": 15.0,
+    "steps": 9694,
+    "floors": 20.64633,
     "resting_hr_bpm": 45,
-    "active_kcal": 362.0,
-    "body_battery": 77,
+    "active_kcal": 395.0,
+    "body_battery": 75,
     "stress_avg": 15,
-    "week_steps": 111937
+    "week_steps": 112612
   },
   "training_readiness": {
     "score": 81,
@@ -125,7 +125,7 @@
   },
   "spo2_avg_pct": 95.0,
   "respiration": {
-    "waking_brpm": 14.0,
+    "waking_brpm": 15.0,
     "sleep_brpm": 13.0
   }
 }
