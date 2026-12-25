@@ -1,4 +1,5 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emy38r9x7r9801,2026-12-25,10:06:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,3183,53.05,2.75,,,,100,25503417819,38.25,12.8,2,,,Miami Beach walk (Garmin 25503417819; 2.75 mi; +105 ft). Karvonen zones from cardio-minutes (RHR 46 / max 168); warmup below Z1 counted in zone1.
 emy3644lgcdv01,2026-12-25,10:51:18,5th-street-new,5th Street (New),main,5th Street (New),m1791726491514,Slant Press,,1,15,15,,,,,,,,,,,,,,
 emy3644lgqyo02,2026-12-25,10:51:18,5th-street-new,5th Street (New),main,5th Street (New),m1791726491514,Slant Press,,2,25,10,,,,,,,,,,,,,,
 emy36ateqw6804,2026-12-25,10:56:30,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline; regular,1,,25,,,,,,,,,,,,,,
