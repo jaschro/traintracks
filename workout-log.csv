@@ -1,4 +1,5 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emy4ph7v53z901,2026-12-26,10:06:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,3486,58.1,2.08,,,,79,25512957862,58.1,,,,,Jupiter walk (Garmin 25512957862; 2.08 mi; +131 ft). All Zone 1 - max minute HR ~118 (Karvonen RHR 46 / max 168).
 emy4l0vymp9f01,2026-12-26,10:36:27,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,30,,,,,,,,,,,,,,
 emy4l0vymzse02,2026-12-26,10:36:27,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,,2,,30,,,,,,,,,,,,,,
 emy4l1duvlci04,2026-12-26,10:36:50,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,incline,1,,25,,,,,,,,,,,,,,
