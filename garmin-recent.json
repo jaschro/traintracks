@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T01:06:50Z",
-  "today": "2026-12-27",
+  "fetched_at": "2026-12-28T11:32:52Z",
+  "today": "2026-12-28",
   "recent_activities": [
     {
       "activity_id": "25512957862",
@@ -85,40 +85,26 @@
       "active_kcal": 190.0,
       "elevation_gain_ft": 108,
       "speed_avg_mph": 2.5
-    },
-    {
-      "activity_id": "25386250023",
-      "date": "2026-12-13",
-      "start_time": "09:51:35",
-      "type": "walking",
-      "name": "Los Angeles Walking",
-      "duration_sec": 3242,
-      "distance_mi": 2.69,
-      "hr_avg_bpm": 89.0,
-      "hr_max_bpm": 121.0,
-      "active_kcal": 324.0,
-      "elevation_gain_ft": 59,
-      "speed_avg_mph": 2.99
     }
   ],
   "today_stats": {
-    "steps": 7498,
-    "floors": 1.66175,
-    "resting_hr_bpm": 46,
-    "active_kcal": 145.0,
-    "body_battery": 46,
-    "stress_avg": 27,
-    "week_steps": 108406
+    "steps": 17,
+    "floors": 0.0,
+    "resting_hr_bpm": 50,
+    "active_kcal": 0.0,
+    "body_battery": 54,
+    "stress_avg": 23,
+    "week_steps": 89663
   },
   "training_readiness": {
-    "score": 95,
-    "level": "PRIME",
-    "feedback": "READY_TO_GO"
+    "score": 94,
+    "level": "HIGH",
+    "feedback": "WELL_RECOVERED"
   },
   "vo2max": 43.0,
   "intensity": {
-    "week_moderate_sec": 7200,
-    "week_vigorous_sec": 4440
+    "week_moderate_sec": 0,
+    "week_vigorous_sec": 0
   },
   "hrv": {
     "date": "2026-12-27",
@@ -137,9 +123,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 95.0
   },
-  "spo2_avg_pct": 95.0,
+  "spo2_avg_pct": 91.0,
   "respiration": {
-    "waking_brpm": 13.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": 15.0,
+    "sleep_brpm": null
   }
 }
