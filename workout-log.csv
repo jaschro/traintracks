@@ -1,4 +1,7 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emy7e4d76sti01,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,1,30,20,,,,,,,,,,,,,,
+emy7e4d765w502,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,2,40,15,,,,,,,,,,,,,,
+emy7e4d767nu03,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,3,50,10,,,,,,,,,,,,,,
 emy6saj2uw4d01,2026-12-27,23:35:27,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emy6sb0tywnb05,2026-12-27,23:35:50,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,15,,,,,,,,,,,,,,
 emy6sepinzdb07,2026-12-27,23:38:42,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,elbow-planks,Elbow Planks,,1,,,60,1,,,,,,,,,,,,
