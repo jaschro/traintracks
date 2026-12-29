@@ -1,6 +1,7 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
 emy8uqgafbay01,2026-12-29,10:19:21,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,high-planks,High Planks,,1,,,60,1,,,,,,,,,,,,
 emy8uqq93xto03,2026-12-29,10:19:34,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,push-ups,Push Ups,,1,,20,,,,,,,,,,,,,,
+emy8uqvtc9xk05,2026-12-29,10:19:41,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,squats,Squats,slow,1,,20,,,,,,,,,,,,,,
 emy7e4d76sti01,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,1,30,20,,,,,,,,,,,,,,
 emy7e4d765w502,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,2,40,15,,,,,,,,,,,,,,
 emy7e4d767nu03,2026-12-28,09:46:31,generic,Common Machines,selectorized-machines,Selectorized Machines,tricep-pulldown-extension,Tricep Pulldown Extension,,3,50,10,,,,,,,,,,,,,,
