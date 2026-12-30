@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T23:40:24Z",
-  "today": "2026-12-29",
+  "fetched_at": "2026-12-30T06:30:56Z",
+  "today": "2026-12-30",
   "recent_activities": [
     {
       "activity_id": "25536623039",
@@ -85,35 +85,21 @@
       "active_kcal": 517.0,
       "elevation_gain_ft": 102,
       "speed_avg_mph": 2.52
-    },
-    {
-      "activity_id": "25405665291",
-      "date": "2026-12-15",
-      "start_time": "11:39:38",
-      "type": "walking",
-      "name": "New York Walking",
-      "duration_sec": 2710,
-      "distance_mi": 1.88,
-      "hr_avg_bpm": 78.0,
-      "hr_max_bpm": 110.0,
-      "active_kcal": 190.0,
-      "elevation_gain_ft": 108,
-      "speed_avg_mph": 2.5
     }
   ],
   "today_stats": {
-    "steps": 4573,
-    "floors": 1.0,
+    "steps": 10875,
+    "floors": 2.78314,
     "resting_hr_bpm": 46,
-    "active_kcal": 112.0,
-    "body_battery": 47,
-    "stress_avg": 28,
-    "week_steps": 96572
+    "active_kcal": 240.0,
+    "body_battery": null,
+    "stress_avg": 29,
+    "week_steps": 85549
   },
   "training_readiness": {
-    "score": 91,
-    "level": "HIGH",
-    "feedback": "EXCELLENT_RECOVERY"
+    "score": null,
+    "level": null,
+    "feedback": null
   },
   "vo2max": 43.0,
   "intensity": {
@@ -137,9 +123,9 @@
     "respiration_brpm": 15.0,
     "spo2_pct": 96.0
   },
-  "spo2_avg_pct": 95.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 16.0,
-    "sleep_brpm": 15.0
+    "waking_brpm": null,
+    "sleep_brpm": null
   }
 }
