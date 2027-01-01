@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T23:38:04Z",
-  "today": "2026-12-31",
+  "fetched_at": "2027-01-01T06:56:44Z",
+  "today": "2027-01-01",
   "recent_activities": [
     {
       "activity_id": "25569142682",
@@ -102,18 +102,18 @@
     }
   ],
   "today_stats": {
-    "steps": 10767,
+    "steps": 17103,
     "floors": 1.53117,
     "resting_hr_bpm": 47,
-    "active_kcal": 383.0,
-    "body_battery": 55,
-    "stress_avg": 25,
-    "week_steps": 94530
+    "active_kcal": 527.0,
+    "body_battery": null,
+    "stress_avg": 34,
+    "week_steps": 83837
   },
   "training_readiness": {
-    "score": 97,
-    "level": "PRIME",
-    "feedback": "READY_FOR_ACTION"
+    "score": 94,
+    "level": "HIGH",
+    "feedback": "WELL_RECOVERED"
   },
   "vo2max": 43.0,
   "intensity": {
@@ -137,9 +137,9 @@
     "respiration_brpm": 14.0,
     "spo2_pct": 93.0
   },
-  "spo2_avg_pct": 92.0,
+  "spo2_avg_pct": null,
   "respiration": {
-    "waking_brpm": 14.0,
-    "sleep_brpm": 14.0
+    "waking_brpm": null,
+    "sleep_brpm": null
   }
 }
