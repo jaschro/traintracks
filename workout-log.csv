@@ -1,4 +1,6 @@
 id,date,time,gym_id,gym,room_id,room,machine_id,machine,variant,set,weight_lb,reps,duration_sec,duration_min,distance_mi,speed_mph,level,incline_pct,hr_avg_bpm,garmin_id,zone1_min,zone2_min,zone3_min,zone4_min,zone5_min,notes
+emydz0jneteb01,2027-01-01,00:18:01,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,1,,20,,,,,,,,,,,,,,
+emydz0jnel0402,2027-01-01,00:18:01,generic,Common Machines,bodyweight-no-equipment,Bodyweight — No Equipment,leg-lifts,Leg Lifts,,2,,20,,,,,,,,,,,,,,
 emybtp8t687y01,2026-12-31,10:22:00,generic,Common Machines,outdoor-activities,Outdoor Activities,walk,Walk,,1,,,1344,22.4,1,,,,70,25569142682,22.3,,,,,Miami Beach walk (Garmin 25569142682; 1.0 mi; +16 ft). All Zone 1 - max minute HR ~82 (Karvonen RHR 46 / max 168).
 emybsrt85fj401,2026-12-31,11:47:44,mb-jcc,MB JCC,weight-machines-1786026388213,Weight Machines,m1786026962087,Chest Press (True Palladium),,1,40,15,,,,,,,,,,,,,,
 emybsrt85bzt02,2026-12-31,11:47:44,mb-jcc,MB JCC,weight-machines-1786026388213,Weight Machines,m1786026962087,Chest Press (True Palladium),,2,55,20,,,,,,,,,,,,,,
