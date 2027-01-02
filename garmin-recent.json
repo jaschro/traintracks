@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T05:21:42Z",
+  "fetched_at": "2027-01-02T06:19:48Z",
   "today": "2027-01-02",
   "recent_activities": [
     {
@@ -125,9 +125,9 @@
     "week_steps": 83003
   },
   "training_readiness": {
-    "score": 74,
-    "level": "MODERATE",
-    "feedback": "GOOD_SLEEP_HISTORY"
+    "score": 75,
+    "level": "HIGH",
+    "feedback": "WELL_RECOVERED"
   },
   "vo2max": 43.0,
   "intensity": {
