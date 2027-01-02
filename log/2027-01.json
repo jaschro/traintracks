@@ -1,4 +1,6 @@
 [
+{"reps":20,"variant":[],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Squats","time":"09:20:04","notes":"","id":"emyeidme9iro01","set":1,"date":"2027-01-02","machine_id":"squats","gym_id":"generic"},
+{"reps":20,"variant":[],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Squats","time":"09:20:04","notes":"","id":"emyeidme9v4t02","set":2,"date":"2027-01-02","machine_id":"squats","gym_id":"generic"},
 {"weight_lb":null,"reps":20,"variant":[],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Leg Lifts","time":"00:18:01","notes":"","id":"emydz0jneteb01","set":1,"date":"2027-01-01","machine_id":"leg-lifts","gym_id":"generic"},
 {"weight_lb":null,"reps":20,"variant":[],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Leg Lifts","time":"00:18:01","notes":"","id":"emydz0jnel0402","set":2,"date":"2027-01-01","machine_id":"leg-lifts","gym_id":"generic"},
 {"reps":35,"variant":["right"],"gym":"Common Machines","room_id":"bodyweight-no-equipment","room":"Bodyweight — No Equipment","machine":"Side Leg Lifts","time":"00:20:57","notes":"","id":"emydz4bkd9iz04","set":1,"date":"2027-01-01","machine_id":"m1794718776135","gym_id":"generic"},
